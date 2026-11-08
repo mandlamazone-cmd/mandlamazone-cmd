@@ -1,16 +1,34 @@
-## Hi there 👋
+### Hi, I'm Cryro 👋
 
-<!--
-**mandlamazone-cmd/mandlamazone-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer in Zurich. I build web and mobile products end to end: the database, a **Laravel** back end with REST APIs and real-time features, the **React Native** app in the App Store and Google Play, and the Linux servers behind it all.
 
-Here are some ideas to get you started:
+I started in graphic design, taught myself web development on client projects, and have since designed, built and launched four live platforms. I write tests for what I build and care about security and clear UI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Open to remote freelance and part-time work.** [Malt](https://www.malt.com/profile/cryromazone) · [LinkedIn](https://www.linkedin.com/in/cryro-mazone-150450306)
+
+---
+
+#### Live products I built
+
+| Product | What it does | Links |
+|---|---|---|
+| **Gists** | Social chat app: real-time 1:1 and group chat, voice and video calls, live rooms, music | [Web](https://gists.chat) · [App Store](https://apps.apple.com/us/app/gists/id6825472946) · [Google Play](https://play.google.com/store/apps/details?id=chat.gists.app) |
+| **iAd Properties** | Property listings and short-stay bookings in Zimbabwe, with map search and online payments | [Web](https://iadproperties.co.zw) · [App Store](https://apps.apple.com/app/iadproperties/id6820242274) · [Google Play](https://play.google.com/store/apps/details?id=com.grahamtafadzwa.iadproperties) |
+| **iAdvertise.store** | Online marketplace with stores, listings, bids, chat and scam screening | [Web](https://iadvertise.store) · [App Store](https://apps.apple.com/us/app/iadvertise-store/id6749509393) · [Google Play](https://play.google.com/store/apps/details?id=com.grahamtafadzwa.gomobile) |
+| **Bvunza AI** | AI assistant for the Zimbabwean market | [Web](https://bvunza.ai) · [App Store](https://apps.apple.com/app/bvunza-ai/id6761188400) · [Google Play](https://play.google.com/store/apps/details?id=ai.bvunza.mobile) |
+
+The production code for these is private. These public repos show how I work:
+
+- **[laravel-task-api](https://github.com/mandlamazone-cmd/laravel-task-api)**: versioned Laravel REST API with Sanctum, policies, OpenAPI docs, 78 tests and CI
+- **[task-api-mobile](https://github.com/mandlamazone-cmd/task-api-mobile)**: its Expo / React Native client in TypeScript, with optimistic updates and tests
+- **[rappen](https://github.com/mandlamazone-cmd/rappen)**: personal finance and Swiss tax companion in Laravel 13 and Tailwind 4, with 46 tests
+
+#### Tech I use
+
+**Back end:** PHP 8, Laravel, REST APIs, queues, Sanctum, Laravel Reverb (WebSockets), MySQL  
+**Mobile:** React Native, Expo, TypeScript, TanStack Query, push notifications, EAS store releases  
+**Front end:** JavaScript, Tailwind CSS, Alpine.js, Blade, WordPress  
+**Infrastructure:** Ubuntu, Nginx, Supervisor, Cloudflare (DNS, R2), GitHub Actions  
+**Quality:** PHPUnit, Jest, React Native Testing Library, Laravel Pint, ESLint
+
+English (native) · German (B1)
