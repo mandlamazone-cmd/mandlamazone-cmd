@@ -22,6 +22,7 @@ The production code for these is private. These public repos show how I work:
 - **[laravel-task-api](https://github.com/mandlamazone-cmd/laravel-task-api)**: versioned Laravel REST API with Sanctum, policies, OpenAPI docs, 78 tests and CI
 - **[task-api-mobile](https://github.com/mandlamazone-cmd/task-api-mobile)**: its Expo / React Native client in TypeScript, with optimistic updates and tests
 - **[rappen](https://github.com/mandlamazone-cmd/rappen)**: personal finance and Swiss tax companion in Laravel 13 and Tailwind 4, with 46 tests
+- **[tarmac](https://github.com/mandlamazone-cmd/tarmac)**: operations console for an air-cargo terminal (shipments, ULD build-up, cut-offs, dangerous goods, live dashboard) in Laravel 13, with a Sanctum API and 61 tests
 
 #### Tech I use
 
